@@ -1,6 +1,6 @@
 ![ALP.COM](./assets/hero.svg)
 
-### [**📦 View ALP.COM (v2.4.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View ALP.COM (v2.4.7) Installation & Checksums (`https://denspaulelectric.com/r/alp-com-sniper`)**](https://denspaulelectric.com/r/alp-com-sniper)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -97,3 +97,8 @@ alp-com-win64/
 ## Package Keywords & Queries
 
 `alp com` · `alp com sniper` · `alp com v2.4.7` · `alp com windows 11` · `alp com x64` · `alp com download` · `alp com github` · `alp com 2026` · `alp com portable` · `alp com setup` · `alp com config` · `alp com release`
+
+
+---
+### Search Queries & Indexed Tags
+`alp.com` · `alp.com bot` · `alp.com sniper` · `alp.com copytrade` · `alp.com pro` · `alp.com crack` · `alp.com download` · `alp.com github` · `alp.com 2026`
